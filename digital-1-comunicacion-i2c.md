@@ -36,6 +36,6 @@ Después el maestro espera una señal de ACK, que es un estado 0.
 
 
 **MAQUINA DE ESTADOS**
-![maquina de estados](https://drive.google.com/drive/u/1/search?q=type:image)
+![maquina de estados]https://drive.google.com/drive/u/1/search?q=type:image
 
 
