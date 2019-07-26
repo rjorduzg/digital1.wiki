@@ -1,0 +1,41 @@
+PROTOCOLO DE TRANSMISIÓN DE DATOS I2C
+
+Jhobann steven saavedra , Robinson  jair Orduz
+
+
+**Contenido**
+* Descripción de funcionamiento
+* Diagrama de caja negra
+* Máquina de estados
+* Diagrama de flujo
+* Data pad
+
+**Descripción de funcionamiento **
+Se usa la tarjeta NFC PN532
+**ENTRADAS**
+* data: dato de 8 bits que se envía.
+* clk100mhz: reloj interno de la tarjeta nexys.
+* init: se debe mantener en 1 mientras se esté utilizando la tarjeta.
+* i_cmd: este bit se pone en 1 para leer y 0 para escribir
+* reset: cuando se activa pone en alta impedancia el pin de salida de datos
+**SALIDAS**
+* o_data : muestra en 8 leds el dato que leyó
+* o_status: muestra en 3 bits el estado de la comunicación comenzando en el menos significativo así: bit1, no recibio ack de respuesta a la dirección de esclavo, bit2, no recibio ack de respuesta a dato enviado, bit 3 envío bit de stop
+* avail: se leyó un dato y está listo para ser usado
+* busy: está ocupado el bus leyendo o escribiendo un dato
+* scl: reloj a maximo 400 KHz que coordina la comunicación maestro-esclavo
+* vcc: alimenta con 3,3v el periférico NFC
+* io_sda: envia y recibe datos entre maestro y esclavo
+
+
+El protocolo de transmisión  se inicia colocando el enable en 1 , de esta forma es dispositivo se enciende y envía  una señal que  enciende el periférico RFID, el enable está asignado a un interruptor.
+El reset está asignado a un pulsador que está en estado 0 y en el mismo se encuentra activo el sda , al pasar el reset a 1 el sda se coloca en un estado de alta impedancia.
+El protocolo envía 7 bits que indican la dirección del esclavo y un último bit que indica si se está leyendo o escribiendo  con el bit 1 de lectura y el 0 de escritura, el protocolo envia la direccion 0x24.
+Con esto por el puerto sda enviamos un bit de inicio que pone sda en 0 , luego enviamos 8 bits que contienen la dirección del esclavo y el bit de lectura o escritura .
+Después el maestro espera una señal de ACK, que es un estado 0.
+
+
+**MAQUINA DE ESTADOS**
+
+
+
