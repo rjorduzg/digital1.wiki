@@ -49,3 +49,9 @@ Después el maestro espera una señal de ACK, que es un estado 0.
 
 **DIAGRAMA DE CAJA NEGRA**
 ![caja negra](https://github.com/link1020/i2c/blob/master/cajanegra.jpeg)
+**DATA PATH**
+![data path](https://github.com/rjorduzg/digital1/blob/master/Selecci%C3%B3n_005.png)
+
+**REFERENCIAS**
+* https://es.wikipedia.org/wiki/I%C2%B2C
+* https://teslabem.com/nivel-intermedio/fundamentos-del-protocolo-i2c-aprende/
