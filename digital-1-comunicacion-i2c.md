@@ -40,4 +40,5 @@ Después el maestro espera una señal de ACK, que es un estado 0.
 **MAQUINA DE ESTADOS**
 ![m. estados](https://github.com/link1020/i2c/blob/master/WhatsApp%20Image%202019-07-26%20at%2013.10.28.jpeg)
 
-
+**DIAGRAMA DE FLUJO**
+![diagrama de flujo](https://github.com/link1020/i2c/blob/master/flujo.jpeg)
