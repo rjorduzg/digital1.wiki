@@ -12,6 +12,9 @@ Jhobann steven saavedra , Robinson  jair Orduz
 
 **Descripción de funcionamiento **
 El i2c de sus siglas en ingles (inter integrate circuid)  es un protocolo de comunicación  el cual transfiere los datos de forma serial. Con este protocolo podemos tener varios dispositivos esclavos conectados a uno o a varios maestros 
+El protocolo consta de dos terminales por las que se realiza la transmisión , SDA Y SCL.
+SDA (serial data) es un de entrada y salida  transmitiendo datos entre el maestro y el esclavo.
+SCL(serial clock) es la terminal por la que se enviá la señal de reloj
 Se usa la tarjeta NFC PN532
 ![master-slave i2c](https://teslabem.com/wp-content/uploads/2017/02/Fundamentos-I2C-Maestro-esclavo.jpg)
 **ENTRADAS**
