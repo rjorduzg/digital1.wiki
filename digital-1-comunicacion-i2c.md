@@ -42,5 +42,7 @@ Después el maestro espera una señal de ACK, que es un estado 0.
 
 **DIAGRAMA DE FLUJO**
 ![diagrama de flujo](https://github.com/link1020/i2c/blob/master/flujo.jpeg)
+
+
 **DIAGRAMA DE CAJA NEGRA**
 ![caja negra](https://github.com/link1020/i2c/blob/master/cajanegra.jpeg)
