@@ -11,7 +11,9 @@ Jhobann steven saavedra , Robinson  jair Orduz
 * Data pad
 
 **Descripción de funcionamiento **
+El i2c de sus siglas en ingles (inter integrate circuid)  es un protocolo de comunicación  el cual transfiere los datos de forma serial. Con este protocolo podemos tener varios dispositivos esclavos conectados a uno o a varios maestros 
 Se usa la tarjeta NFC PN532
+![master-slave i2c](https://teslabem.com/wp-content/uploads/2017/02/Fundamentos-I2C-Maestro-esclavo.jpg)
 **ENTRADAS**
 * data: dato de 8 bits que se envía.
 * clk100mhz: reloj interno de la tarjeta nexys.
