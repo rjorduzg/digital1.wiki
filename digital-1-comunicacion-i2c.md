@@ -35,10 +35,12 @@ El reset está asignado a un pulsador que está en estado 0 y en el mismo se enc
 El protocolo envía 7 bits que indican la dirección del esclavo y un último bit que indica si se está leyendo o escribiendo  con el bit 1 de lectura y el 0 de escritura, el protocolo envia la direccion 0x24.
 Con esto por el puerto sda enviamos un bit de inicio que pone sda en 0 , luego enviamos 8 bits que contienen la dirección del esclavo y el bit de lectura o escritura .
 Después el maestro espera una señal de ACK, que es un estado 0.
-
+**DIAGRAMA DE CAJA NEGRA**
 
 **MAQUINA DE ESTADOS**
 ![m. estados](https://github.com/link1020/i2c/blob/master/WhatsApp%20Image%202019-07-26%20at%2013.10.28.jpeg)
 
 **DIAGRAMA DE FLUJO**
 ![diagrama de flujo](https://github.com/link1020/i2c/blob/master/flujo.jpeg)
+**DIAGRAMA DE CAJA NEGRA**
+![caja negra](https://github.com/link1020/i2c/blob/master/cajanegra.jpeg)
